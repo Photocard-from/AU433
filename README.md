@@ -12,7 +12,7 @@ https://www.kaggle.com/datasets/vadimshabashov/oxford5k
 Вот тут неплохая подборка датасетов, при желание – можете выбрать отсюда
 https://habr.com/ru/companies/magnus-tech/articles/954130/
 
-#Дедлайн - 16.11 23:59
+# Дедлайн - 16.11 23:59
 
 
 
